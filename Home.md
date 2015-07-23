@@ -61,7 +61,7 @@ Typing `NEW`, deletes the program from memory, `DIR` lists the files you have cr
 
 `LOAD my_first_program`
 
-Typing `RENUMBER` will renumber the lines in increments of 10. RENUMBER 100, will renumber the lines in increments of 100. 
+Typing `RENUMBER` will renumber the lines in increments of 10. `RENUMBER 100`, will renumber the lines in increments of 100. 
 
 # Examples
 
