@@ -1,0 +1,1 @@
+Server BASIC is an server side BASIC Interpreter. it's inspiration came form a visit the the Computer History Museum in San Jose, where the author was reminded how easy it was to pick up a home computer in the 80's and write some code in BASIC. Server Basic brings the BASIC programming language to the browser and allows anyone to write some code quickly and easily.
