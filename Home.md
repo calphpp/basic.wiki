@@ -49,7 +49,7 @@ If the login credentials are incorrect you will receive the message `Username or
 
 # Example Code, Execution and Saving.
 
-There is no editor mode entering code is at the `>` prompt, just type the line number, the command and press enter when complete, for example:
+Enter code at the `>` prompt - just type the line number, the command and press enter when complete, for example:
 
 `> 1 REM --- This is Line 1 ---`
 
