@@ -55,7 +55,7 @@ If the login credentials are incorrect you will receive the message `Username or
 `20 PRINT A$`<br \>
 `30 END`<br \>
 
-Typing `RUN` will execute the code, `LIST` will show the code, and `DELETE 10` for example will delete line 10. This code snippet can be saved by entering the following at the prompt:
+Typing `RUN` will execute the code, `LIST` will show the code, and `DELETE 10`, for example, will delete line 10. This code snippet can be saved by entering the following at the prompt:
 
 `SAVE my_first_program`
 
