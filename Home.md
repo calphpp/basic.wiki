@@ -49,19 +49,25 @@ If the login credentials are incorrect you will receive the message `Username or
 
 # Example Code, Execution and Saving.
 
-## Simple Print
+There is no editor mode entering code is at the `>` prompt, just type the line number, the command and press enter when complete, for example:
 
-`10 LET A$ = "TEST"`<br \>
-`20 PRINT A$`<br \>
-`30 END`<br \>
+`> 1 REM --- This is Line 1 ---`
 
 Typing `RUN` will execute the code, `LIST` will show the code, and `DELETE 10`, for example, will delete line 10. This code snippet can be saved by entering the following at the prompt:
 
 `SAVE my_first_program`
 
-Typing NEW, deletes the program from memory, DIR lists the files you have created. The file can be re-loaded into memory using the following
+Typing `NEW`, deletes the program from memory, `DIR` lists the files you have created. The file can be re-loaded into memory using the following:
 
 `LOAD my_first_program`
+
+Typing `RENUMBER` will renumber the lines in increments of 10. RENUMBER 100, will renumber the lines in increments of 100. 
+
+## Simple Print
+
+`10 LET A$ = "TEST"`<br \>
+`20 PRINT A$`<br \>
+`30 END`<br \>
 
 ## Plot a sine wave
 
@@ -83,7 +89,3 @@ Typing NEW, deletes the program from memory, DIR lists the files you have create
 `120 NEXT X`<br \>
 `150 GRAPHEND `<br \>
 `160 END `<br \>
-
-Typing `RENUMBER` will renumber the lines in increments of 10.
-
-
