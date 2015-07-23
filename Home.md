@@ -24,7 +24,7 @@ If the system is running correctly you will be presented with the text:
 Type `HELP` and you will see the available command syntax and descriptions.
 
 # Creating an Account
-Before you can write any code you will need to create and account. The following user management commands are available pre-LOGIN:
+Before you can write any code you will need to create an account. The following user management commands are available pre-LOGIN:
 
 `USERADD <USERNAME>, <PASSWORD>, <PASSWORD>, <EMAIL>` <BR \>
 `LOGIN <USERNAME>, <PASSWORD>`<BR \>
