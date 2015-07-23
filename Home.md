@@ -15,11 +15,39 @@ define('PASSWORD', 'basic99');
 In the basic root directory an output file is created, <USERNUM>-ouput.php, ensure permissions are set on the server so this file can we written and executed.
 
 # Getting Started
-If the system is running you will be presented with the text
+If the system is running correctly you will be presented with the text:
 
-`Server BASIC `
-`Ready`
-`>`
+`Server BASIC `<br \>
+`Ready`<br \>
+`>`<br \>
+
+Type `HELP` and you will see the available command syntax and descriptions.
+
+# Creating an Account
+Before you van write any code you will need to create and account. The following user management commands are available pre-LOGIN:
+
+`USERADD <USERNAME>, <PASSWORD>, <PASSWORD>, <EMAIL>` <BR \>
+`LOGIN <USERNAME>, <PASSWORD>`<BR \>
+
+and post LOGIN:
+
+`CHANGEPW <OLD-PASSWORD>, <NEW-PASSWORD>, <NEW-PASSWORD> ` <BR \>
+`LOGOUT`<BR \>
+
+Add a new user using `USERADD`, for eaxmple;
+
+`USERADD basicuser1, basic99, basic99, basicuser1@somemail.com` <BR \>
+
+Then `LOGIN` as follows:
+
+`LOGIN basicuser1, basic99 `<BR \>
+
+If the login credentials are incorrect you will receive the message Username or Password is invalid, If they are correct the prompt will be:
+
+`basicuser1 is now logged in` <BR \>
+`>` <br \>
+
+
 
 
 
