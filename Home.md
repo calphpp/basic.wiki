@@ -14,6 +14,10 @@ Server BASIC is built on a LAMP stack - Apache 2.0.58, PHP 5.1.4, and MySQL 5.0.
 
 In the basic root directory an output file is created, `x-ouput.php`, ensure permissions are set on the server so this file can we written and executed.
 
+If you get the message `Warning: mysql_free_result(): .....` in php.ini set error reporting as follows:
+
+`error_reporting  =  E_ALL & ~E_NOTICE & ~E_WARNING` <br \>
+
 # Getting Started
 If the system is running correctly you will be presented with the text:
 
